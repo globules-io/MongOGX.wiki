@@ -17,4 +17,41 @@
      deleteMany
      find
 
+### Filter Operators
+
+     eq
+     neq
+     gt
+     gte
+     lt
+     lte
+     in     
+     nin
+     text
+     regex
+     mod
+     all
+     size
+
+### Update operators
+
+     currentDate
+     inc
+     min
+     max
+     mul
+     rename
+     set
+     [no support] setOnInsert
+     unset
+
+
+
+
+     
+
+     
+
+
+ 
      
