@@ -1,6 +1,6 @@
 # Welcome to the mongogx wiki!
 
->**MongOGX** is a simple document store/database inspired by MongoDB.
+>**MongOGX** is a simple client based Javascript document store/database inspired by MongoDB.
 
 ## Supported Features
 
