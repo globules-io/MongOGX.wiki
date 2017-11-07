@@ -32,6 +32,7 @@
      mod
      all
      size
+     elemMatch [no support]
 
 ### Update operators
 
@@ -42,7 +43,7 @@
      mul
      rename
      set
-     [no support] setOnInsert
+     setOnInsert [no support]
      unset
 
 
