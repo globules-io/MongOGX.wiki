@@ -84,6 +84,13 @@
      //Specifically target an array to match a property
      $collection = mongogx.find({'favorites.meals.1.name':'pasta'});
 
+## To do
+
+     Write methods for both localstorage and cordova app folder
+     elemMatch
+     Pipeline/Aggregation
+
+
 
 
      
