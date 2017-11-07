@@ -46,6 +46,43 @@
      setOnInsert [no support]
      unset
 
+### Getting started
+
+     //Create instance
+     let mongogx = new OGX.Mongogx();	
+
+     //Create a db
+     mongogx.createDatabase('my_project');	
+
+     //Set as active/current db
+     mongogx.setDatabase('my_project');	
+	
+     //Create a collection
+     mongogx.createCollection('users');		
+	
+     //Set as active/current collection
+     mongogx.setCollection('users');	
+
+     //Insert a bunch of non normalized documents
+     mongogx.insert({first_name:'Eric', age:42, sex:'male', location:{state:'ON', city:'Toronto'}, favorites:{meals:[{name:'pizza'}, {name:'pasta'}]}});
+     mongogx.insert({first_name:'Tania', age:38, sex:'female', location:{state:'ON', city:'Toronto'}}); 
+     mongogx.insert({first_name:'Julien', age:45, sex:'male', location:{state:null, city:'Stockholm'}});
+     mongogx.insert({first_name:'George', age:55, sex:'male', location:{state:'QC', city:'Montreal'}, arts:{martial:['kickboxing', 'wresting']}});	
+
+     //Find all documents given a state
+     $collection = mongogx.find({'location.state':'ON'});
+
+     //Find all users older than 20
+     $collection = mongogx.find({age:{$gt:20}});
+
+     //Find all males older than 20 living in Toronto
+     $collection = mongogx.find({age:{$gt:20}, sex:'male', 'location.city':'Toronto'});
+ 
+     //Find all users with favorite meal matching pizza
+     $collection = mongogx.find({'favorites.meals.name':'pizza'});
+
+     //Specifically target an array to match a property
+     $collection = mongogx.find({'favorites.meals.1.name':'pasta'});
 
 
 
