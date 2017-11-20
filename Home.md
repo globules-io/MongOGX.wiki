@@ -63,7 +63,7 @@
        }
      }
 
-### Getting started
+## Getting started
 
      //Create instance
      let mongogx = new OGX.Mongogx();	
@@ -102,8 +102,7 @@
      $collection = mongogx.find({'favorites.meals.1.name':'pasta'});
 
 ## To do
-
-     Write methods for both localstorage and cordova app folder
+   
      elemMatch
      Pipeline/Aggregation
 
