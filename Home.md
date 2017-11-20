@@ -49,7 +49,7 @@
 ### Getting started
 
      //Create instance
-     let mongogx = new OGX.Mongogx();	
+     let mongogx = new OGX.Mongogx(_SELECTED_DATABASE_, _SELECTED_COLLECTION_, _OPTIONS_);	
 
      //Create a db
      mongogx.createDatabase('my_project');	
