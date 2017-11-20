@@ -47,6 +47,22 @@
      setOnInsert [no support]
      unset
 
+## Instantiate
+
+    let mongogx = new OGX.Mongogx(_SELECTED_DATABASE_, _SELECTED_COLLECTION_, _OPTIONS_);	
+    //_SELECTED_DATABASE_, optional, the database to select upon start, defaults to null
+    //_SELECTED_COLLECTION_, optional, the collection to select upon start, defaults to null
+    //_OPTIONS_, optional.
+
+### Options
+    {
+       storage: //OGX.Mongogx.LOCAL_STORAGE | OGX.Mongogx.APP_STORAGE, //defaults to OGX.Mongogx.LOCAL_STORAGE
+       write_concern:{
+             mode:OGX.Mongogx.WRITE_DIRECT, //Only supported mode for now, default
+             delay:5 //timeout before operation
+       }
+     }
+
 ### Getting started
 
      //Create instance
