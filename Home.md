@@ -1,6 +1,7 @@
 # Welcome to the MongOGX wiki!
 
->**MongOGX** is a simple client based Javascript document store/database inspired by MongoDB.
+>**MongOGX** is a simple client based JavaScript document store/database inspired by MongoDB that requires no dependencies. It supports _local storage_ and _application data storage_ (via Cordova) storage modes.
+
 
 ## Supported Features
 
