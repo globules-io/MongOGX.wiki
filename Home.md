@@ -109,6 +109,9 @@
 ## Cordova
 
 > If you are using APP_STORAGE via Cordova, you must pass and wait for a callback fired when the database is ready, such as
+     function onDbReady(){
+           //you can now use mongogx
+     }
 
      let options = {
           storage:OGX.Mongogx.APP_STORAGE,
@@ -117,11 +120,7 @@
               delay:5 //timeout before operation
           },
           callback:onDbReady
-     };
-
-     function onDbReady(){
-           //you can now use mongogx
-     }
+     };   
 
      let mongogx = new OGX.Mongogx(null, null, options);  
 
