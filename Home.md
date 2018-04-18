@@ -106,10 +106,24 @@
      elemMatch
      Pipeline/Aggregation
 
+## Cordova
 
+> If you are using APP_STORAGE via Cordova, you must pass and wait for a callback fired when the database is ready, such as
 
+     let options = {
+          storage:OGX.Mongogx.APP_STORAGE,
+          write_concern:{
+              mode:OGX.Mongogx.WRITE_DIRECT, //Only supported mode for now, default
+              delay:5 //timeout before operation
+          },
+          callback:onDbReady
+     };
 
-     
+     function onDbReady(){
+           //you can now use mongogx
+     }
+
+     let mongogx = new OGX.Mongogx(null, null, options);  
 
      
 
