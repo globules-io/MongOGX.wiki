@@ -56,14 +56,19 @@
     //_SELECTED_COLLECTION_, optional, the collection to select upon start, defaults to null
     //_OPTIONS_, optional.
 
+> MongOGX will create the database _SELECTED_DATABASE_ if passed and does not exist, as well as the collection.
+
 ### Options
     {
        storage: //OGX.Mongogx.LOCAL_STORAGE | OGX.Mongogx.APP_STORAGE, //defaults to OGX.Mongogx.LOCAL_STORAGE
+       format: //OGX.Mongogx.FORMAT_ARRAY | OGX.Mongogx.FORMAT_OBJECT, //defaults to OGX.Mongogx.FORMAT_OBJECT
        write_concern:{
              mode:OGX.Mongogx.WRITE_DIRECT, //Only supported mode for now, default
              delay:5 //timeout before operation
        }
      }
+
+> MongOGX by default output the result of a search (_find_) as a collection (_FORMAT_OBJECT_) or as an array (_FORMAT_ARRAY_)
 
 ## Getting started
 
