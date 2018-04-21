@@ -87,19 +87,19 @@
      mongogx.insert({first_name:'George', age:55, sex:'male', location:{state:'QC', city:'Montreal'}, arts:{martial:['kickboxing', 'wresting']}});	
 
      //Find all documents given a state
-     $collection = mongogx.find({'location.state':'ON'});
+     collection = mongogx.find({'location.state':'ON'});
 
      //Find all users older than 20
-     $collection = mongogx.find({age:{$gt:20}});
+     collection = mongogx.find({age:{$gt:20}});
 
      //Find all males older than 20 living in Toronto
-     $collection = mongogx.find({age:{$gt:20}, sex:'male', 'location.city':'Toronto'});
+     collection = mongogx.find({age:{$gt:20}, sex:'male', 'location.city':'Toronto'});
  
      //Find all users with favorite meal matching pizza
-     $collection = mongogx.find({'favorites.meals.name':'pizza'});
+     collection = mongogx.find({'favorites.meals.name':'pizza'});
 
      //Specifically target an array to match a property
-     $collection = mongogx.find({'favorites.meals.1.name':'pasta'});
+     collection = mongogx.find({'favorites.meals.1.name':'pasta'});
 
 ## To do
    
