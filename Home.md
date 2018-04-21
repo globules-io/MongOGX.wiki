@@ -110,11 +110,6 @@
      //Specifically target an array to match a property
      collection = mongogx.find({'favorites.meals.1.name':'pasta'});
 
-## To do
-   
-     elemMatch
-     Pipeline/Aggregation
-
 ## Cordova
 
 > If you are using APP_STORAGE via Cordova, you must pass and wait for a callback fired when the database is ready, such as
@@ -132,6 +127,12 @@
      };   
 
      let mongogx = new OGX.Mongogx(null, null, options);  
+
+## To do
+   
+     elemMatch
+     Pipeline/Aggregation
+     Seperate db/collections files in APP_STORAGE mode
 
      
 
