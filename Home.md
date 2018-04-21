@@ -86,6 +86,8 @@
      mongogx.insert({first_name:'Julien', age:45, sex:'male', location:{state:null, city:'Stockholm'}});
      mongogx.insert({first_name:'George', age:55, sex:'male', location:{state:'QC', city:'Montreal'}, arts:{martial:['kickboxing', 'wresting']}});	
 
+     let collection;
+
      //Find all documents given a state
      collection = mongogx.find({'location.state':'ON'});
 
