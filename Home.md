@@ -17,6 +17,8 @@
      deleteOne
      deleteMany
      find
+     toArray
+     toJSON
 
 ### Filter Operators
 
