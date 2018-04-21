@@ -56,7 +56,7 @@
     //_SELECTED_COLLECTION_, optional, the collection to select upon start, defaults to null
     //_OPTIONS_, optional.
 
-> MongOGX will create the database _SELECTED_DATABASE_ if passed and does not exist, as well as the collection.
+> MongOGX will create the database _SELECTED_DATABASE_ if passed and does not exist, as well as the collection _SELECTED_COLLECTION_.
 
 ### Options
     {
