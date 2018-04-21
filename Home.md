@@ -113,6 +113,7 @@
 ## Cordova
 
 > If you are using APP_STORAGE via Cordova, you must pass and wait for a callback fired when the database is ready, such as
+
      function onDbReady(){
            //you can now use mongogx
      }
