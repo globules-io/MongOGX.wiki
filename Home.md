@@ -1,6 +1,6 @@
 # Welcome to the MongOGX wiki!
 
->**MongOGX** is a simple JavaScript based document store/database inspired by MongoDB that requires no dependencies. It supports _local storage_ and _application data storage_ (via Cordova - [cordova-plugin-file](https://github.com/apache/cordova-plugin-file)) storage modes.
+>**MongOGX** is a simple JavaScript based document store/database inspired by MongoDB. It supports _local storage_ and _application data storage_ (via Cordova - [cordova-plugin-file](https://github.com/apache/cordova-plugin-file)) storage modes. It also supports encryption.
 
 
 ## Supported Features
@@ -65,7 +65,8 @@
        write_concern:{
              mode:OGX.Mongogx.WRITE_DIRECT, //Only supported mode for now, default
              delay:5 //timeout before operation
-       }
+       },
+       encryption:false|{scheme:'AES', key:'mysecretkey'} //ASE Encyption
      }
 
 > MongOGX by default output the result of a search (_find_) as a collection (_FORMAT_OBJECT_) or as an array (_FORMAT_ARRAY_)
