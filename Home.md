@@ -1,6 +1,6 @@
 # Welcome to the MongOGX wiki!
 
->**MongOGX** is a simple JavaScript based document store/database inspired by MongoDB. It supports _local storage_ and _application data storage_ (via Cordova - [cordova-plugin-file](https://github.com/apache/cordova-plugin-file)) storage modes. It also supports encryption.
+>**MongOGX** is a simple JavaScript based document store/database inspired by MongoDB. It supports _local storage_ and _application data storage_ (via Cordova - [cordova-plugin-file](https://github.com/apache/cordova-plugin-file)) storage modes. It also supports encryption (via code.google.com/p/crypto-js).
 
 
 ## Supported Features
