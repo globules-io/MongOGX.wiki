@@ -71,6 +71,12 @@
 
 > MongOGX by default output the result of a search (_find_) as a collection (_FORMAT_OBJECT_) or as an array (_FORMAT_ARRAY_)
 
+### Encryption
+
+> MongOGX supports AES encryption. To write/read encrypted data, you have to declare the scheme (AES only for now) and the key, such as
+
+     {..., encryption:{scheme:'AES', key:'mysecretkey'}}
+
 ## Getting started
 
      //Create instance
