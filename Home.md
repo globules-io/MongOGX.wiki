@@ -141,7 +141,6 @@
      elemMatch
      Pipeline/Aggregation
      Seperate db/collections files in APP_STORAGE mode
-     Encryption
 
      
 
