@@ -71,6 +71,13 @@
 
 > MongOGX by default output the result of a search (_find_) as a collection (_FORMAT_OBJECT_) or as an array (_FORMAT_ARRAY_)
 
+### Load modes (wip)
+
+> To limit memory usage and allow larger datasets to be handled, you can set the _load_concern_ to _LOAD_DROP_. This will only load a collection on demand and drop it from memory is the collection has not been used for a certain time.
+
+> The default _load_concern_ mode is set to _LOAD_FULL_, which loads the entire db/collections.
+
+
 ### Encryption
 
 > MongOGX supports AES encryption. To write/read encrypted data, you have to declare the scheme (AES only for now) and the key, such as
