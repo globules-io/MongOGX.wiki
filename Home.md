@@ -75,6 +75,8 @@
 
 > To limit memory usage and allow larger datasets to be handled, you can set the _load_concern_ to _LOAD_DROP_. This will only load a collection on demand and drop it from memory is the collection has not been used for a certain time.
 
+     {..., load_concern:{mode:OGX.Mongogx.LOAD_FULL, delay:180000}}
+
 > The default _load_concern_ mode is set to _LOAD_FULL_, which loads the entire db/collections.
 
 
