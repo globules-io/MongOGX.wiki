@@ -74,7 +74,7 @@
 
 > MongOGX by default output the result of a search (_find_) as a collection (_FORMAT_OBJECT_) or as an array (_FORMAT_ARRAY_)
 
-### Load modes (**wip**)
+### Load modes (**wip** - v0.2)
 
 > In order to save memory usage, multiple _load_concern_ modes are available: _LOAD_FULL_ (default), _LOAD_DROP_ and _LOAD_STICK_.
 
