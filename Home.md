@@ -78,7 +78,7 @@
 
 > In order to save memory usage, multiple _load_concern_ modes are available: _LOAD_FULL_ (default), _LOAD_DROP_ and _LOAD_STICK_.
 
-#### LOAD_DROP
+##### LOAD_DROP
 
 > To limit memory usage and allow larger datasets to be handled, you can set the _load_concern_ to _LOAD_DROP_. This will only load a collection on demand and drop it from memory is the collection has not been used for a certain time. This mode is only available for _APP_STORAGE_ storage mode. Due to the storage limit of _localStorage_ (between 2 and 10 MB depending on the environment), it wouldn't make sense to load and drop from _localStorage_
 
