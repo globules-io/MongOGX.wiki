@@ -77,7 +77,9 @@
 
      {..., load_concern:{mode:OGX.Mongogx.LOAD_FULL, delay:180000}}
 
-> The default _load_concern_ mode is set to _LOAD_FULL_, which loads the entire db/collections.
+> You can also reduce memory by using the _LOAD_STICK_ which loads db/collections on demand and then keep them loaded into memory. This mode is both available with _localStorage_ and _appStorage_
+
+> Finally, the default _load_concern_ mode is set to _LOAD_FULL_, which loads the entire db/collections.
 
 
 ### Encryption
