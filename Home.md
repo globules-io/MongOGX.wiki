@@ -69,7 +69,7 @@
        load_concern:{
             mode: OGX.Mongogx.LOAD_FULL |  OGX.Mongogx.LOAD_STICK | OGX.Mongogx.LOAD_DROP
        },
-       encryption:false|{scheme:'AES', key:'mysecretkey'} //ASE Encyption
+       encryption:false|{scheme:'AES', key:'mysecretkey'} //AES Encyption
      }
 
 > MongOGX by default output the result of a search (_find_) as a collection (_FORMAT_OBJECT_) or as an array (_FORMAT_ARRAY_)
