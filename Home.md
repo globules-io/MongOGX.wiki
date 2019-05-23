@@ -84,13 +84,13 @@
 
      {..., load_concern:{mode:OGX.Mongogx.LOAD_DROP, delay:180000}}
 
-#### LOAD_STICK
+##### LOAD_STICK
 
 > You can also reduce memory by using the _LOAD_STICK_ which loads db/collections on demand and then keep them loaded into memory. This mode is both available with _localStorage_ and _appStorage_
 
      {..., load_concern:{mode:OGX.Mongogx.LOAD_STICK}}
 
-#### LOAD_FULL
+##### LOAD_FULL
 
 > Finally, the default _load_concern_ mode is set to _LOAD_FULL_, which loads the entire db/collections into memory.
 
