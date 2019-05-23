@@ -60,11 +60,14 @@
 
 ### Options
     {
-       storage: //OGX.Mongogx.LOCAL_STORAGE | OGX.Mongogx.APP_STORAGE, //defaults to OGX.Mongogx.LOCAL_STORAGE
-       format: //OGX.Mongogx.FORMAT_ARRAY | OGX.Mongogx.FORMAT_OBJECT, //defaults to OGX.Mongogx.FORMAT_OBJECT
+       storage: OGX.Mongogx.LOCAL_STORAGE | OGX.Mongogx.APP_STORAGE, //defaults to OGX.Mongogx.LOCAL_STORAGE
+       format: OGX.Mongogx.FORMAT_ARRAY | OGX.Mongogx.FORMAT_OBJECT, //defaults to OGX.Mongogx.FORMAT_OBJECT
        write_concern:{
-             mode:OGX.Mongogx.WRITE_DIRECT, //Only supported mode for now, default
+             mode: OGX.Mongogx.WRITE_DIRECT, //Only supported mode for now, default
              delay:5 //timeout before operation
+       },
+       load_concern:{
+            mode: OGX.Mongogx.LOAD_FULL |  OGX.Mongogx.LOAD_STICK | OGX.Mongogx.LOAD_DROP
        },
        encryption:false|{scheme:'AES', key:'mysecretkey'} //ASE Encyption
      }
