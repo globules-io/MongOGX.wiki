@@ -142,8 +142,9 @@
      Pipeline/Aggregation
      Seperate db/collections files in APP_STORAGE mode + load_concern
 
-## Note : due to JavaScript limitations and my own misunderstanding of useless features like async await, load_concern has been removed and master resetted to v0.15.
+## Note
 
+> Due to JavaScript limitations and my own misunderstanding of features like async await, load_concern has been removed and master resetted to v0.15. Bottom line is all data must be loaded to prevent any async state that would force to work with callbacks and/or promises which would make the querying syntax unbearable.
      
 
 
