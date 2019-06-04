@@ -142,6 +142,8 @@
      Pipeline/Aggregation
      Seperate db/collections files in APP_STORAGE mode + load_concern
 
+## Note : due to JavaScript limitations and my own misunderstanding of useless features like async await, load_concern has been removed and master resetted to v0.15.
+
      
 
 
