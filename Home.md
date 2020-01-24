@@ -56,7 +56,7 @@
     //_SELECTED_COLLECTION_, optional, the collection to select upon start, defaults to null
     //_OPTIONS_, optional.
 
-> MongOGX will create the database _SELECTED_DATABASE_ if passed and does not exist, as well as the collection _SELECTED_COLLECTION_.
+> MongOGX will create the database `SELECTED_DATABASE` if passed and does not exist, as well as the collection `SELECTED_COLLECTION`.
 
 ### Options
     {
@@ -69,7 +69,7 @@
        encryption:false|{scheme:'AES', key:'mysecretkey'} //AES Encyption
      }
 
-> MongOGX by default output the result of a search (_find_) as a collection (_FORMAT_OBJECT_) or as an array (_FORMAT_ARRAY_)
+> MongOGX by default output the result of a search (`find`) as a collection (`FORMAT_OBJECT`) or as an array (`FORMAT_ARRAY`)
 
 ### Encryption
 
@@ -119,7 +119,7 @@
 
 ## Cordova
 
-> If you are using APP_STORAGE via Cordova, you must pass and wait for a callback fired when the database is ready, such as
+> If you are using `APP_STORAGE` via Cordova, you must pass and wait for a callback fired when the database is ready, such as
 
      function onDbReady(){
            //you can now use mongogx
