@@ -21,7 +21,7 @@
      toArray
      toJSON
 
-> Note that remove empties the collection but does not delete the actual collection. To delete use deleteCollection
+> Note that `remove` empties the collection but does not delete the actual collection. To delete use deleteCollection
 
 ### Filter Operators
 
