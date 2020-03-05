@@ -59,6 +59,7 @@
      getCollection
      createCollection
      deleteCollection
+     clearCollection
      hasCollection
 
 ## Instantiate
