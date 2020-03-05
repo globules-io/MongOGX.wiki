@@ -3,7 +3,7 @@
 >**MongOGX** is a simple JavaScript based document store/database inspired by MongoDB. It supports _local storage_ and _application data storage_ (via Cordova - [cordova-plugin-file](https://github.com/apache/cordova-plugin-file)) storage modes. It also supports encryption (via code.google.com/p/crypto-js - added to this repo).
 
 
-## Supported Features
+## Supported Standard Features
 
 ### Collections
 
@@ -16,9 +16,12 @@
      replaceOne
      deleteOne
      deleteMany
+     remove
      find
      toArray
      toJSON
+
+> Note that remove empties the collection but does not delete the actual collection. To delete use deleteCollection
 
 ### Filter Operators
 
@@ -48,6 +51,15 @@
      set
      setOnInsert [no support]
      unset
+
+## Additional methods
+
+     setCollection
+     getCollections
+     getCollection
+     createCollection
+     deleteCollection
+     hasCollection
 
 ## Instantiate
 
