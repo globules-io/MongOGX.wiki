@@ -6,6 +6,14 @@
 
      {{mongogx myDb.MyCollection.find(MyQuery)}}
 
+## Installation
+
+> Go to the release page and download the latest build or, if you are using npm
+
+     npm install @globules-io/mongogx
+
+> This will copy `mongogx.min.js` in `www/js/lib/globules`. If `index.html` is found in `www/`, the link will be added to the index file.
+
 
 ## Supported Standard Features
 
