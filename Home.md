@@ -53,6 +53,8 @@
      size
      elemMatch [no support]
 
+> Also note that since version `1.2.2`, you can use implied eq operator, such as `{property:value}` instead of `{property{eq:value}}`
+
 ### Update operators
 
      currentDate
