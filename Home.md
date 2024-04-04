@@ -30,6 +30,7 @@
      deleteMany
      remove
      find
+     findOne 1.2.2+
      toArray
      toJSON
 
